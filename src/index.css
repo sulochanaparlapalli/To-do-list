@@ -1,0 +1,130 @@
+/* 🌆 Page Background */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: black;
+  color: white;
+}
+
+/* 🧾 Main Title Bar */
+.main {
+  background-color: #f4c542;
+  color: black;
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  padding: 15px 0;
+  border-bottom: 3px solid #000;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* 🧩 Menu Grid Layout */
+.menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  justify-items: center;
+  padding: 30px;
+}
+
+/* 🍰 Recipe Card Container */
+.recipe-container {
+  background-color: #fff0f0;
+  border: 2px solid #bcbcbc;
+  border-radius: 10px;
+  width: 260px;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1);
+  color: #3e2c1c;
+  overflow: hidden;
+  text-align: center;
+  transition: all 0.3s ease;
+  transform-origin: center;
+  position: relative;
+}
+
+/* ✨ Hover Animation */
+.recipe-container:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 0 18px rgba(255, 90, 90, 0.6),
+              0 0 30px rgba(255, 255, 255, 0.1);
+  border-color: #ff5a5a;
+}
+
+/* 🔺 Top Header (Red Bar) */
+.recipe-header {
+  background-color: #ff5a5a;
+  color: white;
+  padding: 8px 0;
+  transition: background-color 0.3s ease;
+}
+
+.recipe-header h2 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.recipe-header p {
+  font-size: 0.8rem;
+  margin-top: 4px;
+  color: #f7f7f7;
+}
+
+/* 🍴 Recipe Details */
+.recipe-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  background-color: #fff;
+  color: #3e2c1c;
+}
+
+.DetailsMain {
+  text-align: left;
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
+/* 🍛 Food Image */
+.foodimg {
+  height: 90px;
+  width: 90px;
+  border-radius: 6px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+/* Add zoom on hover */
+.recipe-container:hover .foodimg {
+  transform: scale(1.08);
+}
+
+/* 🍵 Footer */
+.recipe-footer {
+  background-color: #f4c542;
+  color: black;
+  padding: 8px 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-top: 1px solid #c4c4c4;
+}
+
+/* 🧍 Responsive Adjustments */
+@media (max-width: 768px) {
+  .menu {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+
+  .recipe-container {
+    width: 220px;
+  }
+}
+
+
+
+
+
